@@ -1,0 +1,27 @@
+.hero {
+  padding: $spacing-lg;
+  text-align: center;
+
+  &__title {
+    color: $color-primary;
+    font-size: 2rem;
+  }
+
+  &__text {
+    margin: $spacing-md 0;
+  }
+
+  &__button {
+    padding: $spacing-sm $spacing-md;
+
+    &--primary {
+      background-color: $color-primary;
+      color: $color-light;
+      border: none;
+    }
+  }
+
+  @include responsive(mobile) {
+    padding: $spacing-md;
+ }
+}

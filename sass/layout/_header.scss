@@ -1,0 +1,32 @@
+.header {
+  background-color: $color-light;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $spacing-md $spacing-lg;
+
+  &__list {
+    display: flex;
+    gap: $spacing-md;
+    list-style: none;
+  }
+
+  &__link {
+    text-decoration: none;
+    color: $color-dark;
+    font-weight: 600;
+  }
+
+  @include responsive(mobile) {
+    flex-direction: column;
+
+    &__list {
+      flex-direction: column;
+      margin-top: $spacing-sm;
+    }
+  }
+}
